@@ -11,5 +11,6 @@ Commercial properties should follow appropriate maintenance schedules and manufa
 Selecting a reliable Escalator Motor Repair Company in Dubai is important for maintaining escalator performance and reducing operational interruptions. Professional inspections and timely maintenance can help extend equipment service life.
 For escalator repair and maintenance enquiries, contact Karsar Elevators.
 ## Contact Karsar Elevators
-Phone: [+971 55 946 0194](tel:971 55 946 0194)
+Phone: +971 55 946 0194
+
 Email: [karsarliftsescalators@gmail.com](mailto:karsarliftsescalators@gmail.com)
